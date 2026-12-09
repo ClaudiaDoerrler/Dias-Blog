@@ -37,7 +37,10 @@ But that is not how life works.
 
 Like water: sometimes liquid, sometimes frozen into a snowflake, sometimes evaporating in the summer. It is simply a state. The feeling that you have to change, that something has to change, leads nowhere - and certainly not to the "Christmas Prince".
 
+::: {.text-center}
+
 ![like snoflake](Baum.jpg){fig-align="center" width="50%"}
+:::
 
 ## The Season of Love, Reimagined
 
