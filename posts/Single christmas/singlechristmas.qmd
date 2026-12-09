@@ -3,7 +3,7 @@ title: "Single at Christmas"
 author: "Dia"
 date: "2026-12-09"
 categories: [Love, Self-Love, Christmas, Reflection]
-description: "This article is for everyone who is single at Christmas and wonders whether they need to change something."
+description: "This article is for everyone who is single at Christmas."
 image: "singleanweihnachten.jpg"
 
 ---
@@ -11,9 +11,9 @@ image: "singleanweihnachten.jpg"
 ![single at Christmas](singleanweihnachten.jpg){fig-align="center" width="50%"}
 :::
 
-Outside, thick white snowflakes are falling. Fairy lights glow on the wall. I sit wrapped up in my warm blanket on my bed, watching the bustle outside the window. No one is with me.
+Outside, thick white snowflakes are falling. Fairy lights glow on the wall. I sit wrapped up in my warm blanket, watching the bustle outside the window. No one is with me.
 
-Christmas is coming soon, the season of love. In the background, the usual Christmas pop songs are playing softly: "Last Christmas", "All I Want for Christmas Is You", "Baby, Please Come Home", and whatever they are all called.
+Christmas is coming soon, the season of love. The usual Christmas pop songs are playing softly in the background. "Last Christmas, I gave you my heart", "All I Want for Christmas Is You", "Baby, Please Come Home", and whatever they are all called.
 
 ## Everyone Around Me
 
@@ -21,13 +21,13 @@ While the world around me is swept up in romance, my life has never been further
 
 I think of my colleague, who I had a meeting with this morning and who is having a baby. Of my friend from university, who is expecting her second. Of another friend, who just got married.
 
-All of them make me feel as if I should change something about being single. As if it were a decision. As if there were a light switch you could simply flip on and off.
+They all make me feel as if I should change something about being single. As if it were a decision. As if there were a light switch you could simply flip on and off.
 
-## A Letter to Santa
+## A Wish Under the Tree
 
-It seems as if you only need to find yourself in the right love songs, sing along to "Baby, Please Come Home", and your Christmas miracle will arrive.
+It seems as if you only need to find yourself in the right love songs, sing along to "All I Want for Christmas Is You", and your Christmas miracle will arrive.
 
-Every other movie on Netflix is about exactly that. All those fairy tales like "A Christmas Prince" make us believe it is possible, if only we believe hard enough. As if you could write Santa a letter and wish for the love of your life.
+Every other movie on Netflix is about exactly that: "The Knight Before Christmas", "A Christmas Prince", all those fairy tales that make us believe it is possible, if only we believe hard enough. As if you could write Santa a letter and wish for the love of your life under the tree.
 
 But that is not how life works.
 
@@ -35,33 +35,27 @@ But that is not how life works.
 
 **Being single is not a decision. It is a state.**
 
-Like water: sometimes liquid, sometimes frozen into snowflakes, sometimes evaporating in the summer heat. A state I don't want to change right now, and can't change either.
+Like water: sometimes liquid, sometimes frozen into a snowflake, sometimes evaporating in the summer. It is simply a state I don't want to change right now, and can't change either.
 
-Of course there are steps you can take to find someone. And of course it has something to do with yourself, too. But the feeling that you have to change, that something has to change, leads nowhere. And certainly not to the Christmas Prince.
+The feeling that you have to change, that something has to change, leads nowhere. And certainly not to the "Christmas Prince".
 
-I did try. Last summer I went on twenty dates. And they gave me nothing. Really, nothing at all.
-
-And yet, today of all days, my thoughts drift back to the person I was dating a year ago. Was it right to end it? The doubts come quietly, like the songs in the background. I let them be there.
-
-::: {.text-center}
-![fairy lights](lichterkette.jpg){fig-align="center" width="50%"}
-:::
+! [Snow] (Baum.jpg){fig-align="center" width="50%"}
 
 ## The Season of Love, Reimagined
 
 Maybe the season of love can also be a time to live the love for yourself. A time to feel the magic of life that lifts you up.
 
-You can light a candle for yourself. Bake Christmas cookies. Give something to others, bring joy to a stranger.
+You can light a candle for yourself. Bake Christmas cookies. Catch snowflakes. Give something to others, bring joy to a stranger.
 
-Give simply because you want to give. Not because you expect something in return. But because giving is human.
+Give simply because you want to give. Not because you believe you should get something back. But because giving is human.
 
 ## Silently Falls the Snow
 
 Outside, it is still snowing. I get up and light a candle. For me.
 
-Then I switch from the pop songs to the classics and quietly sing along to "Leise rieselt der Schnee", "Silently Falls the Snow". A song that doesn't glorify romantic love.
+Then I switch from the pop songs to the classics and quietly sing along to "Leise rieselt der Schnee", a German carol about softly falling snow. A song that doesn't glorify romantic love.
 
-Maybe Christmas isn't the celebration of romantic love at all, but a celebration of love for humanity. We give, we share, we think of each other.
+As I hum along, I think, full of wonder: maybe Christmas isn't the celebration of romantic love at all. Maybe it is a celebration of love for humanity. We give, we share, we think of each other.
 
 **Love lives within us. It has never disappeared.**
 
@@ -73,6 +67,7 @@ Maybe Christmas isn't the celebration of romantic love at all, but a celebration
 **- How can you show yourself love every day?**
 
 **- Who would you like to give something to, simply for the joy of giving?**
+:::
 
-![candle](kerze.jpg){fig-align="center" width="50%"}
+! [wonderland] (Winterland.jpg){fig-align="center" width="50%"}
 :::
