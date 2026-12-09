@@ -35,11 +35,9 @@ But that is not how life works.
 
 **Being single is not a decision. It is a state.**
 
-Like water: sometimes liquid, sometimes frozen into a snowflake, sometimes evaporating in the summer. It is simply a state I don't want to change right now, and can't change either.
+Like water: sometimes liquid, sometimes frozen into a snowflake, sometimes evaporating in the summer. It is simply a state. The feeling that you have to change, that something has to change, leads nowhere - and certainly not to the "Christmas Prince".
 
-The feeling that you have to change, that something has to change, leads nowhere. And certainly not to the "Christmas Prince".
-
-![being single is a state, like water sometimes frozen](Baum.jpg){fig-align="center" width="50%"}
+![like snoflake](Baum.jpg){fig-align="center" width="50%"}
 
 ## The Season of Love, Reimagined
 
@@ -69,5 +67,8 @@ As I hum along, I think, full of wonder: maybe Christmas isn't the celebration o
 **- Who would you like to give something to, simply for the joy of giving?**
 :::
 
+::: {.text-center}
+
 ![magic of winter](Winterland.jpg){fig-align="center" width="50%"}
+
 :::
