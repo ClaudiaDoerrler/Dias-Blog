@@ -39,7 +39,7 @@ Like water: sometimes liquid, sometimes frozen into a snowflake, sometimes evapo
 
 ::: {.text-center}
 
-![like snoflake](Baum.jpg){fig-align="center" width="50%"}
+![like snowflake](Baum.jpg){fig-align="center" width="50%"}
 :::
 
 ## The Season of Love, Reimagined
